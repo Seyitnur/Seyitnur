@@ -1,16 +1,209 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**Seyitnur/Seyitnur** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi 👋, I'm Seyitnur
 
-Here are some ideas to get you started:
+### Backend & Mobile Developer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Building scalable web backends with Django and cross-platform mobile applications with Flutter.
+
+English • Русский ↓
+
+</div>
+
+---
+
+# 🇬🇧 English
+
+## 👨‍💻 About Me
+
+I'm a Backend & Mobile Developer with commercial experience building production-ready applications.
+
+My primary stack is **Python, Django, Django REST Framework and Flutter**.
+
+I enjoy designing clean architectures, developing scalable REST APIs, and building applications that solve real business problems.
+
+Currently I'm focused on:
+
+- Backend Architecture
+- Mobile Development
+- SaaS Products
+- Freelance & Remote Work
+
+---
+
+## 🚀 Tech Stack
+
+### Backend
+
+- Python
+- Django
+- Django REST Framework
+
+### Mobile
+
+- Flutter
+- Firebase
+
+### Database
+
+- PostgreSQL
+- SQLite
+
+### Authentication
+
+- JWT Authentication
+- REST API
+
+### Tools
+
+- Git
+- Linux
+- Docker (Learning)
+
+---
+
+## 💼 Experience
+
+- ~1 year of commercial development experience
+- Production-ready E-Commerce Backend
+- Full Stack Flutter + Django Application
+- REST APIs
+- Authentication Systems
+
+---
+
+## 📌 Featured Projects
+
+### 🛒 E-Commerce Backend
+
+Production-ready backend for an online store.
+
+Features:
+
+- JWT Authentication
+- Products
+- Categories
+- Orders
+- Cart
+- Admin Panel
+- REST API
+
+---
+
+### 📱 Private Flutter Application
+
+A full-stack mobile application built with Flutter and Django.
+
+This project is private and actively maintained.
+
+---
+
+### 🔐 Authentication API
+
+Reusable authentication system built with Django REST Framework.
+
+---
+
+## 📚 Currently Learning
+
+- Docker
+- CI/CD
+- System Design
+- DevOps
+
+---
+
+## 🎯 2026-2027 Goals
+
+- Build high-quality SaaS products
+- Grow as a Freelance Developer
+- Contribute to Open Source
+- Master Cloud Deployment
+
+---
+
+## 📫 Contact
+
+Telegram: @sey1tnur
+
+Email: seyitnur.a.atayev.tm@gmail.com
+
+LinkedIn (Coming Soon)
+
+---
+
+# 🇷🇺 Русский
+
+## 👨‍💻 Обо мне
+
+Backend и Mobile разработчик с коммерческим опытом разработки.
+
+Основной стек:
+
+- Python
+- Django
+- Django REST Framework
+- Flutter
+
+Занимаюсь разработкой масштабируемых backend-систем, REST API и мобильных приложений.
+
+Интересуюсь архитектурой приложений, качественным кодом и созданием продуктов, которыми удобно пользоваться.
+
+---
+
+## 🚀 Стек
+
+### Backend
+
+- Python
+- Django
+- Django REST Framework
+
+### Mobile
+
+- Flutter
+- Firebase
+
+### Базы данных
+
+- PostgreSQL
+- SQLite
+
+### Остальное
+
+- REST API
+- JWT
+- Git
+- Linux
+- Docker (изучаю)
+
+---
+
+## 💼 Опыт
+
+- Около года коммерческой разработки
+- Backend интернет-магазина
+- Full Stack Flutter + Django приложение
+- REST API
+- Авторизация и аутентификация
+
+---
+
+## 🎯 Сейчас изучаю
+
+- Docker
+- CI/CD
+- System Design
+- DevOps
+
+---
+
+## 📫 Контакты
+
+Telegram: @sey1tnur
+
+Email: seyitnur.a.atayev.tm@gmail.com
+
+LinkedIn (Скоро)
+
+---
