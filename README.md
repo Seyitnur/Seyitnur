@@ -58,7 +58,7 @@ Currently I'm focused on:
 
 - Git
 - Linux
-- Docker (Learning)
+- Docker
 
 ---
 
@@ -106,7 +106,6 @@ Reusable authentication system built with Django REST Framework.
 
 ## 📚 Currently Learning
 
-- Docker
 - CI/CD
 - System Design
 - DevOps
@@ -175,7 +174,7 @@ Backend и Mobile разработчик с коммерческим опыто�
 - JWT
 - Git
 - Linux
-- Docker (изучаю)
+- Docker
 
 ---
 
@@ -191,7 +190,6 @@ Backend и Mobile разработчик с коммерческим опыто�
 
 ## 🎯 Сейчас изучаю
 
-- Docker
 - CI/CD
 - System Design
 - DevOps
