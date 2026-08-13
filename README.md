@@ -98,9 +98,9 @@ This project is private and actively maintained.
 
 ---
 
-### 🔐 Authentication API
+### 🔐 Open Source Booking API
 
-Reusable authentication system built with Django REST Framework.
+Open Source Hotel Booking API built with Django REST Framework.
 
 ---
 
