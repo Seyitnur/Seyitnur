@@ -98,9 +98,33 @@ This project is private and actively maintained.
 
 ---
 
-### 🔐 Open Source Booking API
+### 🏨 Open Source Hotel Booking API
 
-Open Source Hotel Booking API built with Django REST Framework.
+A production-oriented hotel booking backend built with Django REST Framework and PostgreSQL.
+
+Features:
+
+- JWT Authentication
+- User & Host Accounts
+- Host Verification
+- Hotels & Hotel Types
+- Rooms & Room Images
+- Room Availability Management
+- Hotel Search & Filtering
+- PostgreSQL Trigram Search
+- Hotel Favorites
+- Booking System
+- Booking Guests
+- Coupons & Discounts
+- Payments & Refunds
+- Reviews & Ratings
+- Notifications
+- Device Tokens
+- Locations — Countries, Cities & Districts
+- Django Admin Panel
+- REST API
+- Docker & PostgreSQL
+- Pagination & Query Optimization
 
 ---
 
